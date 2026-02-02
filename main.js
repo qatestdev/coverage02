@@ -52,6 +52,7 @@ this.aw=this.q.slice(-1);
 this.ax=this.q.repeat(2);
 this.ay=this.q.padStart(5,'x');
 this.az=this.q.padEnd(5,'y');
+this.azzz=this.a+1;
 this.ba=this.q.trim();
 this.bb=this.q.startsWith('b');
 this.bc=this.q.endsWith('r');
